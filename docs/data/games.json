@@ -701,16 +701,16 @@
       "platform": "端游"
     },
     {
-      "year": "2026",
-      "window": "年内 Within the Year",
-      "date_raw": "2026",
+      "year": "2027",
+      "window": "Q4",
+      "date_raw": "2027-10-27",
       "cn": "昭和米国物语",
       "en": "Showa American Story",
       "developer": "铃空（NEKCOM Games）",
       "type": "",
-      "date": "2026 年内",
-      "_m_frac": 9.5,
-      "_precision": "window",
+      "date": "2027-10-27",
+      "_m_frac": 21.86666667,
+      "_precision": "day",
       "desc": "铃空（NEKCOM Games）开发的B级片风格RPG。设定在\"日本文化殖民美国\"的架空昭和66年，玩家扮演少女蝶子在末日后的美国大陆上冒险，以夸张的80年代日美流行文化混搭呈现。",
       "platform": "端游"
     },
