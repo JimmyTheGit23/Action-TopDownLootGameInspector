@@ -185,14 +185,14 @@
     {
       "year": "2027",
       "window": "Q2",
-      "date_raw": "2027-04",
+      "date_raw": "2027-04-29",
       "cn": "堕落之主2",
       "en": "Lords of the Fallen 2",
       "developer": "CI Games",
       "type": "",
-      "date": "2027-04",
-      "_m_frac": 15.5,
-      "_precision": "window",
+      "date": "2027-04-29",
+      "_m_frac": 15.93333333,
+      "_precision": "day",
       "desc": "CI Games开发的黑暗奇幻魂Like动作RPG续作。在前作基础上大幅优化战斗手感与探索体验，玩家在双重世界中穿梭，以丰富的武器类型和魔法构筑Build，挑战堕落的巨神与强敌。",
       "platform": "端游"
     },
